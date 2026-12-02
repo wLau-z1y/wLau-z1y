@@ -1,4 +1,4 @@
-## Hi there # Hi, I'm Wai Lau 👋
+## Hi there # Hi, I'm William👋
 
 I am a Year 3 Data Science student at City University of Hong Kong with an interest in machine learning, natural language processing, data analytics, and financial data science.
 
